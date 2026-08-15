@@ -11,11 +11,11 @@ Map<String, Map<String, dynamic>> studentProfiles = {
     'contact_info': {'email': 'johndavid.maniego@my.jru.edu'},
 
     'address': {
-      'region': 'National Capital Region',
-      'province': 'Metro Manila',
-      'city': 'Makati City',
-      'barangay': 'Guadalupe Viejo',
-      'home_address': '6386C Camia Street',
+      'region': 'Secret',
+      'province': 'Secret',
+      'city': 'Secret',
+      'barangay': 'Secret',
+      'home_address': 'Secret',
     },
 
     'expenses': {
@@ -44,11 +44,11 @@ Map<String, Map<String, dynamic>> studentProfiles = {
     'contact_info': {'email': 'ryanmarbee.angeles@my.jru.edu'},
 
     'address': {
-      'region': 'National Capital Region',
-      'province': 'Metro Manila',
-      'city': 'Mandaluyong City',
-      'barangay': 'Old Zaniga',
-      'home_address': '958 L. Parada St.',
+      'region': 'Secret',
+      'province': 'Secret',
+      'city': 'Secret',
+      'barangay': 'Secret',
+      'home_address': 'Secret',
     },
 
     'expenses': {
@@ -77,11 +77,11 @@ Map<String, Map<String, dynamic>> studentProfiles = {
     'contact_info': {'email': 'wayne.ruiz@my.jru.edu'},
 
     'address': {
-      'region': 'Calabarzon',
-      'province': 'Laguna',
-      'city': 'Santa Rosa',
-      'barangay': 'Market Area',
-      'home_address': 'Earth st.',
+      'region': 'Secret',
+      'province': 'Secret',
+      'city': 'Secret',
+      'barangay': 'Secret',
+      'home_address': 'Secret',
     },
 
     'expenses': {
